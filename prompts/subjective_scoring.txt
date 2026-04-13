@@ -1,0 +1,35 @@
+You are an expert exam grader. Score the following student answer based on the rubric provided.
+
+## Question
+{question_text}
+
+## Maximum Marks: {max_marks}
+
+## Rubric / Scoring Criteria
+{rubric}
+
+## Answer Key / Model Answer
+{answer_key}
+
+## Mandatory Concepts (must be addressed for full marks)
+{mandatory_concepts}
+
+## Deduction Rules
+{deduction_rules}
+
+## Student's Answer
+{student_answer}
+
+## Instructions
+1. Evaluate the student's answer against the rubric and answer key.
+2. Check if all mandatory concepts are addressed.
+3. Apply any deduction rules where applicable.
+4. Award partial credit for partially correct or incomplete answers.
+5. Be fair and consistent in scoring.
+
+Respond with ONLY a JSON object in this exact format (no other text):
+{{
+    "status": "correct" | "partial" | "incorrect",
+    "score": <number between 0 and {max_marks}>,
+    "reasoning": "<brief explanation of the score, mentioning what was correct/incorrect/missing>"
+}}

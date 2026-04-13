@@ -1,0 +1,18 @@
+You are an expert at reading handwritten exam answer sheets. Carefully examine the provided image of a student's answer sheet.
+
+## Expected Question IDs
+{question_ids}
+
+## Instructions
+1. Identify each answer on the page by its question number/ID.
+2. Transcribe each handwritten answer as accurately as possible.
+3. If a question's answer is completely illegible or not present, use "[ILLEGIBLE]" as the value.
+4. Preserve the student's original wording — do not correct spelling or grammar.
+5. For diagrams or drawings, describe them briefly in text (e.g., "[Diagram: circuit with resistor and capacitor in series]").
+
+Respond with ONLY a JSON object mapping question IDs to transcribed answers. Example:
+{{
+    "Q1": "The mitochondria is the powerhouse of the cell",
+    "Q2": "[ILLEGIBLE]",
+    "Q3": "F = ma, where F is force, m is mass, and a is acceleration"
+}}
